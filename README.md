@@ -104,11 +104,6 @@ files exist, `assembleRelease` signs with them; they are listed in `.gitignore` 
 To build under another package name (for TVs that only allow certain launchers):
 `./gradlew assembleRelease -PlauncherApplicationId=<package>`.
 
-## App stores
-
-- **GitHub Releases:** every version's APK.
-- **F-Droid:** the listing text and images are in `fastlane/metadata/android/en-US/`, in the layout F-Droid reads.
-
 ## Licence and credits
 
 MIT, see [LICENSE](LICENSE). Originally by Gathin ([Clean Your TV](https://github.com/Gathin23/cleanyourtv)).
