@@ -1,0 +1,20 @@
+Xorex's Home is a simple home screen (launcher) for Android TV and Google TV. It replaces the TV maker's home screen, which is often full of ads and suggested content, with your own apps and nothing else.
+
+<b>What you get</b>
+<ul>
+<li>Your apps in a grid, with a dock row for the ones you use most</li>
+<li>Rotating wallpapers: 26 built in, or send your own from your phone over your Wi-Fi</li>
+<li>Weather on the home screen (from Open-Meteo, no account needed)</li>
+<li>An input/source switcher for HDMI and the tuner</li>
+<li>Hold OK on a tile to move it, remove it from Home or open its App info</li>
+<li>Customisation: apps per row, dock opacity, wallpaper, animations and more</li>
+<li>Reduced motion and a light footprint for TVs with 1 GB of RAM</li>
+</ul>
+
+<b>Privacy</b>
+No ads, no analytics, no accounts. The only internet use is the weather forecast. Phone upload is off until you turn it on, and can be protected with a PIN.
+
+<b>Making it your Home</b>
+Many TVs need one ADB command to make a new launcher the default Home. The project page has the steps.
+
+Based on Clean Your TV by Gathin, MIT licence.

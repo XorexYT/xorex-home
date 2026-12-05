@@ -15,14 +15,15 @@ android {
         versionName '1.0'
     }
 
-    // The signing key stays outside the project's tracked files: work/release/keystore.properties.
-    def releaseKey = rootProject.file('../work/release/keystore.properties')
+    // The signing key stays outside the repository: keystore.properties and the .jks sit in the folder above it.
+    // Without them (F-Droid, other people's builds) the release APK is left unsigned, for the builder to sign.
+    def releaseKey = rootProject.file('../keystore.properties')
     signingConfigs {
         if (releaseKey.exists()) {
             def key = new Properties()
             releaseKey.withInputStream { key.load(it) }
             release {
-                storeFile rootProject.file('../work/release/' + key['storeFile'])
+                storeFile rootProject.file('../' + key['storeFile'])
                 storePassword key['storePassword']
                 keyAlias key['keyAlias']
                 keyPassword key['keyPassword']
@@ -36,7 +37,7 @@ android {
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            signingConfig releaseKey.exists() ? signingConfigs.release : signingConfigs.debug
+            signingConfig releaseKey.exists() ? signingConfigs.release : null
         }
     }
 
