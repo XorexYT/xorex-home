@@ -3,7 +3,9 @@
 A fast, clean home screen (launcher) for Android TV and Google TV. It replaces the TV maker's home screen,
 which is often full of ads and suggestions, with your own apps and nothing else.
 
-![Xorex's Home](fastlane/metadata/android/en-US/images/tvBanner.png)
+| Home | Inputs | Customisation |
+|---|---|---|
+| ![Xorex's Home on a Dawlance TV: clock, weather, top pills and the dock](docs/screenshots/home.jpg) | ![The Inputs menu listing HDMI 1-3 and AV](docs/screenshots/inputs.jpg) | ![The Customisation screen: apps per row, rows below the dock, dock opacity](docs/screenshots/customisation.jpg) |
 
 - Your apps in a grid, with a dock row for the ones you use most
 - 26 built-in wallpapers that rotate, or send your own from your phone over Wi-Fi (off until you turn it on, PIN optional)
