@@ -48,7 +48,8 @@ You need a computer on the same Wi-Fi as the TV, and [ADB](https://developer.and
 5. **Check, then close ADB.** Reboot the TV once and make sure Xorex's Home comes back. Then turn USB debugging
    and Network debugging off again: port 5555 is not encrypted, and anyone on your Wi-Fi could use it.
 
-Do **not** uninstall or disable the TV's own launcher by hand. If you want the ads and bloat gone as well, use
+Disabling the TV's own launcher afterwards gives a smoother experience, but do it only once Xorex's Home has
+survived a reboot as Home, and never uninstall it: the agent prompt below asks you first and does it safely. If you want the ads and bloat gone as well, use
 the agent prompt below or the full kit at [XorexYT/cleanyourtv](https://github.com/XorexYT/cleanyourtv): it backs
 up first and only ever *disables* apps, so everything can be undone.
 
@@ -78,10 +79,21 @@ Install the Xorex's Home launcher on my Android TV at <tv ip> and make it my Hom
    It must answer com.xorex.home/...
 4. Ask me to press Home on the real remote and tell you what I see. Then reboot once (`adb reboot`), reconnect,
    and confirm Home is still com.xorex.home.
-5. Rules: never run `pm uninstall`, never use root, and never disable the TV's own launcher, the TV/HDMI input apps,
-   the keyboard, Bluetooth/remote pairing, Play Store or Play Services. Never open factory or test menus.
+5. Ask me whether I want the TV's own (stock) launcher disabled. Tell me it gives a smoother experience (the
+   stock one stops running in the background and stops taking Home back) and that it can be undone. Only if I
+   say yes, and only after step 4 passed:
+   - Find it: `adb shell cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.HOME`
+     and tell me its package name. If it is com.google.android.tungsten.setupwraith, or a com.cvte.tv.launcher.*
+     package, do not disable it: tell me why and stop this step. On Google TV, also check
+     `adb shell dumpsys wifi | grep -o 'cname=[^ ]*'` and leave setupwraith alone if it owns the Wi-Fi network.
+   - Disable only that one package: `adb shell pm disable-user --user 0 <package>` (never pm uninstall).
+   - Confirm Home still answers com.xorex.home, reboot once, reconnect, and confirm Home and ADB came back.
+     If anything goes wrong, undo it at once with `adb shell pm enable <package>`.
+   - Tell me the undo command so I have it: `adb shell pm enable <package>`.
+6. Rules: never run `pm uninstall`, never use root, and never disable the TV/HDMI input apps, the keyboard,
+   Bluetooth/remote pairing, Play Store or Play Services. Never open factory or test menus.
    If I want ads and bloat removed too, use the PROMPT.md in https://github.com/XorexYT/cleanyourtv instead.
-6. When done, remind me to turn USB debugging and Network debugging off on the TV, and run `adb disconnect`.
+7. When done, remind me to turn USB debugging and Network debugging off on the TV, and run `adb disconnect`.
 ```
 
 ---
