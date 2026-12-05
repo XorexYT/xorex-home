@@ -1,0 +1,15 @@
+# Build output and local SDK path
+.gradle/
+build/
+app/build/
+local.properties
+# Signing key and its passwords never leave this computer
+*.jks
+*.keystore
+keystore.properties
+# Built packages go to GitHub Releases, not the tree
+*.apk
+*.aab
+# macOS metadata
+.DS_Store
+._*

@@ -1,0 +1,27 @@
+# <file><TAB><name>: the name shown under the top-right pills (themes/README.md)
+s-01-dusk-peaks.jpg	Dusk peaks
+s-02-golden-coast.jpg	Golden coast
+s-03-moon-lake.jpg	Moon lake
+s-04-aurora.jpg	Aurora
+s-05-dunes.jpg	Dunes
+s-06-above-the-clouds.jpg	Above the clouds
+s-07-mirror-lake.jpg	Mirror lake
+s-08-tea-hills.jpg	Tea hills
+s-09-alpenglow.jpg	Alpenglow
+s-10-city-lights.jpg	City lights
+s-11-balloon-sunrise.jpg	Balloon sunrise
+s-12-monsoon.jpg	Monsoon
+s-13-lighthouse-coast.jpg	Lighthouse coast
+s-14-autumn-valley.jpg	Autumn valley
+n-001.jpg	Misty karst valley at sunrise, Laos
+n-002.jpg	Autumn reflections, Loch Tummel, Scotland
+n-003.jpg	Morning mist at Tham Sakoen, Thailand
+n-004.jpg	Lake Mystery, New Zealand
+n-005.jpg	Spring bluebell beech wood, Pryor's Wood UK
+n-006.jpg	Autumn calm lake, Ossiacher See Austria
+n-007.jpg	Winter frosted forest at sunrise, Karula Estonia
+n-008.jpg	Green forest with sunbeams, Roruper Holz Germany
+n-009.jpg	Mossy forest, Lierneux Belgium
+n-010.jpg	Misty rainforest lake, Khao Sok Thailand
+n-011.jpg	Misty river dawn, Cherkasy Ukraine
+n-012.jpg	Kuang Si turquoise pool, Laos

@@ -1,0 +1,12 @@
+{
+  "launcher_settings_button": true,
+  "tile_menu": true,
+  "reduced_motion": true,
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 10,
+  "wallpaper_order": "shuffle",
+  "wallpaper_captions": true,
+  "wallpaper_dim": 15,
+  "ambient_glow": false,
+  "key_filter": false
+}
