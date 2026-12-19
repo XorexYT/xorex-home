@@ -54,4 +54,33 @@
         <item name="android:layout_marginEnd">10dp</item>
         <item name="android:gravity">center</item>
     </style>
+    <!-- Material 3 dialogs (M3Dialog): headline, supporting text, list item and button type. -->
+    <style name="M3Headline">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">@string/font_medium</item>
+    </style>
+    <style name="M3Supporting">
+        <item name="android:textColor">#C7FFFFFF</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@string/font_regular</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+    <style name="M3Item">
+        <item name="android:textColor">@color/m3_on_item</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@string/font_medium</item>
+    </style>
+    <style name="M3Button">
+        <item name="android:textColor">@color/m3_on_item</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@string/font_medium</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+    <style name="M3Field">
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textColorHint">#80FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@string/font_body</item>
+    </style>
 </resources>

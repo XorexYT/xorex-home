@@ -3196,18 +3196,21 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     private void dropIn(PopupWindow popup, View panel, View anchor, int gravity) {
         panel.setAlpha(0f);
         panel.setPivotY(0f);
-        panel.setScaleY(0.92f);
+        panel.setScaleY(0.85f);
+        panel.setScaleX(0.96f);
         panel.setTranslationY(-8 * density);
         popup.showAsDropDown(anchor, 0, (int) (10 * density), gravity);
-        panel.animate().alpha(1f).scaleY(1f).translationY(0f).setDuration(reducedMotion ? Motion.REDUCED_MS : 220)
-                .setInterpolator(new android.view.animation.DecelerateInterpolator(1.6f)).start();
+        // Material 3: menus grow from where they were opened, with the emphasized decelerate curve.
+        panel.animate().alpha(1f).scaleX(1f).scaleY(1f).translationY(0f)
+                .setDuration(reducedMotion ? Motion.REDUCED_MS : M3.ENTER_MS)
+                .setInterpolator(M3.EMPHASIZED_DECELERATE).start();
     }
 
     private void addSeparator(LinearLayout rows) {
         View line = new View(this);
         line.setBackgroundColor(0x1FFFFFFF);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, (int) density);
-        int m = (int) (6 * density), h = (int) (12 * density);
+        int m = (int) (6 * density), h = (int) (16 * density);
         lp.setMargins(h, m, h, m);
         rows.addView(line, lp);
     }
@@ -3234,6 +3237,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             popup.dismiss();
             action.run();
         });
+        M3.liftOnFocus(row, 1.02f, animations && !reducedMotion);
         rows.addView(row);
     }
 
@@ -3392,6 +3396,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             }
             return true;
         });
+        M3.liftOnFocus(row, 1.02f, animations && !reducedMotion);
         rows.addView(row);
     }
 

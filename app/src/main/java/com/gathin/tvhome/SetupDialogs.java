@@ -1,7 +1,6 @@
 package com.gathin.tvhome;
 
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.os.Handler;
 import android.os.Looper;
 import android.text.InputType;
@@ -24,13 +23,13 @@ final class SetupDialogs {
                 activity.getString(R.string.phone_upload_set_pin),
                 activity.getString(R.string.phone_upload_no_pin),
                 activity.getString(R.string.phone_upload_turn_off)};
-        new AlertDialog.Builder(activity)
+        new M3Dialog(activity)
                 .setTitle(R.string.phone_upload_label)
                 .setItems(choices, (dialog, which) -> {
                     if (which == 0) {
                         askForPin(activity, changed);
                     } else if (which == 1) {
-                        new AlertDialog.Builder(activity)
+                        new M3Dialog(activity)
                                 .setTitle(R.string.phone_upload_no_pin)
                                 .setMessage(R.string.phone_upload_no_pin_warning)
                                 .setPositiveButton(R.string.phone_upload_no_pin_confirm, (d, w) -> {
@@ -51,7 +50,7 @@ final class SetupDialogs {
         EditText field = new EditText(activity);
         field.setInputType(InputType.TYPE_CLASS_NUMBER | InputType.TYPE_NUMBER_VARIATION_PASSWORD);
         field.setHint(R.string.phone_upload_pin_hint);
-        new AlertDialog.Builder(activity)
+        new M3Dialog(activity)
                 .setTitle(R.string.phone_upload_set_pin)
                 .setView(field)
                 .setPositiveButton(android.R.string.ok, (dialog, which) -> {
@@ -69,7 +68,7 @@ final class SetupDialogs {
 
     static void chooseUnit(Activity activity, Runnable changed) {
         String[] units = {activity.getString(R.string.temperature_celsius), activity.getString(R.string.temperature_fahrenheit)};
-        new AlertDialog.Builder(activity)
+        new M3Dialog(activity)
                 .setTitle(R.string.temperature_title)
                 .setSingleChoiceItems(units, HeaderWeather.fahrenheit(activity) ? 1 : 0, (dialog, which) -> {
                     dialog.dismiss();
@@ -83,7 +82,7 @@ final class SetupDialogs {
         EditText field = new EditText(activity);
         field.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_WORDS);
         field.setHint(R.string.weather_city_hint);
-        new AlertDialog.Builder(activity)
+        new M3Dialog(activity)
                 .setTitle(R.string.weather_title)
                 .setMessage(R.string.weather_privacy)
                 .setView(field)
@@ -127,7 +126,7 @@ final class SetupDialogs {
             labels[i] = place.optString("name") + (region.isEmpty() ? "" : ", " + region)
                     + (country.isEmpty() ? "" : ", " + country);
         }
-        new AlertDialog.Builder(activity)
+        new M3Dialog(activity)
                 .setTitle(R.string.weather_title)
                 .setItems(labels, (dialog, which) -> {
                     JSONObject place = results.optJSONObject(which);

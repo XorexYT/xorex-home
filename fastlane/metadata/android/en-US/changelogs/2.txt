@@ -1,0 +1,5 @@
+Material 3 design for menus and dialogs.
+
+- Setup, Customisation and weather dialogs are redesigned: rounded panels, clear titles, pill buttons, radio buttons and outlined text fields.
+- Warnings now start on Cancel, so going ahead always takes a deliberate press.
+- The Inputs, tile and Settings menus have pill rows, a gentle lift on the selected row, and a smoother opening animation.
