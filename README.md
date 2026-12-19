@@ -29,7 +29,7 @@ You need a computer on the same Wi-Fi as the TV, and [ADB](https://developer.and
    Then Settings → Device Preferences → Developer options → turn on **USB debugging** (and **Network debugging**
    if your TV has it). Note the TV's IP address from Settings → Network.
 2. **Download the APK** from [Releases](https://github.com/XorexYT/xorex-home/releases/latest):
-   `XorexsHome-1.0.apk`.
+   `XorexsHome-1.1.apk`.
 3. **Connect and install.** Replace `192.168.1.50` with your TV's IP, and press *Allow* on the TV when it asks:
 
    ```bash
@@ -37,7 +37,7 @@ You need a computer on the same Wi-Fi as the TV, and [ADB](https://developer.and
    ```
 
    ```bash
-   adb install -r XorexsHome-1.0.apk
+   adb install -r XorexsHome-1.1.apk
    ```
 
 4. **Make it your Home.**
